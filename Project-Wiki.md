@@ -18,5 +18,37 @@
 
 ![Image Description](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/asset/s1.png)
 
+# Use Cases
+## ❤️Here are the mini-tutorials for our application
+### ⭐Engaging in NEW Interactive UI
+![Engage](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/asset/engage.gif)
+### ⭐User Authentication
+#### Sign up
+![Sign Up](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/asset/signup.gif)
+#### Login
+![Login](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/asset/login.gif)
+### ⭐MovieSphere
+#### Personalized Profile Page for Users
+![Profile](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/asset/profile.gif)
+#### Check Out New and Upcoming Movies
+![New Movies](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/asset/new_movies.gif)
+#### Movie Recommendation Mechanism
+![Recommend](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/asset/predicted_movie_poster.gif)
+#### Write Movie Reviews
+![Review](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/asset/review.gif)
+#### today's series
+![Series](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/asset/today_series.gif)
+#### celebrity
+![Celebrity](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/asset/celebrity.gif)
+### ⭐User Interaction
+#### See What Others Have Seen
+![Movies](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/asset/movies-list.gif)
+#### Chat Room
+![Chat](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/asset/ChatRoom.gif)
+
+# Movie Mood Origins
+
+# Video
+
 
 
