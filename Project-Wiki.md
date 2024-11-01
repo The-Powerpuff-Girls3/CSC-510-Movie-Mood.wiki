@@ -6,12 +6,17 @@
 # Introduction
 **Movie Mood: Match your mood with the perfect movie!**
 
-- **Pravite:** Share your feelings with invited users. 
-- **Efficient:** Quick, tailored recommendations to match your current mood. 
-- **Adaptable:** Suggestions shift based on your feedback and feelings.
-- **Accessible:** Works seamlessly across different platforms.
-- **Engaging:** Discover movies that reflect your emotional state.
-- **Interactive:** Chat about your recommendations with friends or the Movie Mood community.
-- **Simple:** Easy installation and setup – start exploring mood-based movie recommendations instantly!
+-*Get Personalized Recommendations*: Enter up to 5 favorite movies to receive tailored movie and TV series suggestions. 
+
+-*Join Private Chat Rooms*: Chat with others who share your taste in an exclusive, invite-only space for personalized movie discussions.
+
+-*Stay Updated*: Discover the latest TV series and celebrity news automatically, keeping you in the loop on what’s trending.
+
+-*Save Your Watch History*: Sign up for an account to save your favorite movies and keep track of your viewing history.
+
+# System architecture
+
+![Image Description](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/asset/s1.png)
+
 
 
