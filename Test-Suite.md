@@ -2,7 +2,7 @@ Below we describe different test-case files that we have written for checking th
 
 # New Tests
 
-## [test_chat.py](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/app/test/test_newchat.py)
+## [test_privatechat.py](https://github.com/The-Powerpuff-Girls3/CSC-510-Movie-Mood/blob/master/app/test/test_newchat.py)
 
 These tests build a test for creating and closing invite-only chat rooms
 
