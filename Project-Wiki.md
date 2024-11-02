@@ -84,5 +84,10 @@ In the end, **Movie Mood** isn’t just about movies; it’s about connecting pe
 
 # Video
 
+check our video link for details 
+Video 1: Why choose our project for the project3!
+https://www.youtube.com/watch?v=GT4u-Y58ngE
 
+Video 2: The new features on our project!
+https://www.youtube.com/watch?v=_VcdkWusnZE
 
