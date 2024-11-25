@@ -81,6 +81,8 @@ As we move forward, our commitment to our users remains strong. We are constantl
 
 In the end, **Movie Mood** isn’t just about movies; it’s about connecting people through the shared experience of film, tailored to their emotional landscapes. We are thrilled to be a part of this cinematic adventure! 🎬💖
 # Video
+check our video link for details Video 1: Why choose our project for the project3! https://www.youtube.com/watch?v=GT4u-Y58ngE
 
+Video 2: The new features on our project! https://www.youtube.com/watch?v=_VcdkWusnZE
 
 
